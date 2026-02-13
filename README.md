@@ -58,7 +58,7 @@ This project creates an interactive map overlay showing the locations and detail
 
 ## Map Image
 
-![The Night of the Intruder Map](night_of_the_intruder_map_overlay.png)
+![The Night of the Intruder Map](night_of_the_intruder_map.png)
 
 ## Running the Script
 

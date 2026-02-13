@@ -192,6 +192,6 @@ ax.legend(custom_lines, ['RAF Mendlesham', 'Aircraft Destroyed', 'Crash Landing'
 plt.tight_layout()
 
 # Save command
-plt.savefig('night_of_the_intruder_map_overlay.png', dpi=300, bbox_inches='tight')
+plt.savefig('night_of_the_intruder_map.png', dpi=300, bbox_inches='tight')
 
 plt.show()
