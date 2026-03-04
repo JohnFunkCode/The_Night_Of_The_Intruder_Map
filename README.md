@@ -73,6 +73,18 @@ This will:
 4. Save the result as `night_of_the_intruder_map_overlay.png` (300 DPI)
 5. Display the map in a window
 
+## Pillow-Stylized Variant
+
+Use the Pillow-based vintage filter in `stylized_alternative_2.py` to post-process the rendered map into a faded WWII look.
+
+- Output file: `night_of_the_intruder_vintage_map_pillow.png`
+
+Run it with:
+
+```bash
+python stylized_alternative_2.py
+```
+
 ## Historical Context
 
 On the night of June 6-7, 1944, Luftwaffe intruders attacked RAF Mendlesham during the height of World War II. This map documents the locations of the aircraft involved, their fates, and the crew members' escape and recovery. It serves as a memorial to those involved in this significant historical event.
@@ -93,4 +105,3 @@ This project is for historical documentation purposes.
 - RAF Mendlesham historical records
 - 34th Bomb Group archives
 - Local Suffolk historical sources
-
