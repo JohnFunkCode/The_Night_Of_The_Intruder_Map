@@ -236,8 +236,16 @@ custom_lines = [Line2D([0], [0], color=color_friendly, marker='*', markersize=24
                 Line2D([0], [0], color=color_highlight, marker='^', markersize=24, lw=0, markeredgecolor='black'),
                 Line2D([0], [0], color='purple', marker='o', markersize=24, lw=0, markeredgecolor='black')]
 
+from matplotlib.transforms import ScaledTranslation
+# Shift the legend 1 inch left and 1 inch up from the axes lower-right corner.
+# ScaledTranslation(-1, 1, fig.dpi_scale_trans) offsets by exactly 1 inch in each direction.
+_legend_transform = ax.transAxes + ScaledTranslation(-1, 1, fig.dpi_scale_trans)
 leg = ax.legend(custom_lines, ['RAF Mendlesham', 'Aircraft Destroyed', 'Crash Landing', 'Airmen Location'],
-                loc='lower right', frameon=True, fontsize=20)
+                loc='lower right',
+                bbox_to_anchor=(1, 0),
+                bbox_transform=_legend_transform,
+                borderaxespad=0,
+                frameon=True, fontsize=20)
 leg.get_frame().set_facecolor(color_paper)
 leg.get_frame().set_edgecolor('black')
 
